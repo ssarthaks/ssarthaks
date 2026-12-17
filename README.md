@@ -97,8 +97,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>LANGUAGES</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,java,swift,rust,html,css&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=ts,js,python,java,swift,rust,html,css&theme=light" alt="TypeScript, JavaScript, Python, Java, Swift, Rust, HTML, CSS" width="368" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, Python, Java, Swift, Rust, HTML, CSS" width="368" height="40" />
       </picture>
     </td>
   </tr>
@@ -106,8 +106,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>FRONTEND</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass&theme=light" alt="React, Next.js, Redux, Tailwind CSS, Sass" width="228" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind%2Csass&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind%2Csass&theme=light" alt="React, Next.js, Redux, Tailwind CSS, Sass" width="228" height="40" />
       </picture>
     </td>
   </tr>
@@ -115,8 +115,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>BACKEND</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,spring,prisma,sequelize&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=nodejs,express,spring,prisma,sequelize&theme=light" alt="Node.js, Express, Spring Boot, Prisma, Sequelize" width="228" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cspring%2Cprisma%2Csequelize&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cspring%2Cprisma%2Csequelize&theme=light" alt="Node.js, Express, Spring Boot, Prisma, Sequelize" width="228" height="40" />
       </picture>
     </td>
   </tr>
@@ -124,17 +124,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>DATA</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite" width="228" height="40" />
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><sub><b>DESKTOP</b></sub></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri,electron&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=tauri,electron&theme=light" alt="Tauri, Electron" width="87" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Csqlite&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Csqlite&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite" width="228" height="40" />
       </picture>
     </td>
   </tr>
@@ -142,8 +133,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>CLOUD & TOOLS</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,vercel,git,githubactions,figma,wordpress&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,githubactions,figma,wordpress&theme=light" alt="AWS, Docker, Vercel, Git, GitHub Actions, Figma, WordPress" width="321" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Cvercel%2Cgit%2Cgithubactions%2Cfigma%2Cwordpress&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Cvercel%2Cgit%2Cgithubactions%2Cfigma%2Cwordpress&theme=light" alt="AWS, Docker, Vercel, Git, GitHub Actions, Figma, WordPress" width="321" height="40" />
       </picture>
     </td>
   </tr>
