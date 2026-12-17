@@ -97,8 +97,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>LANGUAGES</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, HTML, CSS" width="368" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, HTML, CSS" width="181" height="40" />
       </picture>
     </td>
   </tr>
@@ -106,8 +106,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>FRONTEND</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind%2Csass&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Credux%2Ctailwind%2Csass&theme=light" alt="React, Next.js, Redux, Tailwind CSS, Sass" width="228" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Csass&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Csass&theme=light" alt="React, Next.js, Tailwind CSS, Sass/SCSS" width="181" height="40" />
       </picture>
     </td>
   </tr>
@@ -115,8 +115,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td align="right"><sub><b>BACKEND</b></sub></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cspring%2Cprisma%2Csequelize&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cspring%2Cprisma%2Csequelize&theme=light" alt="Node.js, Express, Spring Boot, Prisma, Sequelize" width="228" height="40" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress&theme=light" alt="Node.js, Express" width="87" height="40" />
       </picture>
     </td>
   </tr>
