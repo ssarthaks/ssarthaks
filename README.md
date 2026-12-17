@@ -98,7 +98,7 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, Python, Java, Swift, Rust, HTML, CSS" width="368" height="40" />
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cjava%2Cswift%2Crust%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, HTML, CSS" width="368" height="40" />
       </picture>
     </td>
   </tr>
