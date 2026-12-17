@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="56" viewBox="0 0 820 56" role="img" aria-label="Full Stack Engineer · Next.js · TypeScript · Node.js | Frontend Engineer (Mid-Level) @ Karobar Digital | Building Sarthak Labs: local-first Mac &amp; Windows apps | Securing AI coding agents with Agent Monitor | Open to part-time, freelance &amp; consulting work">
+  <style>
+    .p { font: 500 19px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #e9e9e6; text-anchor: middle; opacity: 0;
+          animation: cycle 16.0s cubic-bezier(.16,1,.3,1) infinite both; }
+    .rule { stroke: #3d3d3a; stroke-width: 1; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(10px); }
+      2.40% { opacity: 1; transform: translateY(0); }
+      17.00% { opacity: 1; transform: translateY(0); }
+      20.00% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p { animation: none; } .p:first-of-type { opacity: 1; }
+    }
+  </style>
+  <line class="rule" x1="40" y1="52" x2="780" y2="52"/>
+  <text class="p" style="animation-delay:0.0s" x="50%" y="34">Full Stack Engineer · Next.js · TypeScript · Node.js</text>
+  <text class="p" style="animation-delay:3.2s" x="50%" y="34">Frontend Engineer (Mid-Level) @ Karobar Digital</text>
+  <text class="p" style="animation-delay:6.4s" x="50%" y="34">Building Sarthak Labs: local-first Mac &amp; Windows apps</text>
+  <text class="p" style="animation-delay:9.6s" x="50%" y="34">Securing AI coding agents with Agent Monitor</text>
+  <text class="p" style="animation-delay:12.8s" x="50%" y="34">Open to part-time, freelance &amp; consulting work</text>
+</svg>
