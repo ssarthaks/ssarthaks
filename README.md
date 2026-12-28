@@ -42,13 +42,13 @@ I'm a **full stack engineer** in Kathmandu with a frontend focus. I've spent 2+ 
   <tr>
     <td width="50%" valign="top">
       <img src="assets/apps/agent-monitor.png" width="52" align="left" alt="Agent Monitor icon" />
-      <b><a href="https://agent-monitor.sarthaksharma.com.np">Agent Monitor</a></b> <sub>v4.2.0 · open source</sub><br/>
+      <b><a href="https://agent-monitor.sarthaksharma.com.np">Agent Monitor</a></b> <sub>v5.0.0 · open source · <a href="https://www.sarthaksharma.com.np/projects/agent-monitor">case study</a></sub><br/>
       <sub>A local-first security runtime and MCP proxy for AI coding agents. It runs a 14-stage, fail-closed check on each action, with human approvals and a tamper-evident audit log.</sub><br/>
       <sub><code>TypeScript</code> <code>Node.js</code> <code>MCP</code> <code>SQLite</code></sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/apps/patrobar.png" width="52" align="left" alt="Patrobar icon" />
-      <b><a href="https://patrobar.sarthaksharma.com.np/">Patrobar</a></b> <sub>v3.1.0 · macOS & Windows</sub><br/>
+      <b><a href="https://nepali-calendar.sarthaksharma.com.np/">Patrobar</a></b> <sub>v3.7.1 · macOS & Windows · <a href="https://www.sarthaksharma.com.np/projects/patrobar">case study</a></sub><br/>
       <sub>A Nepali calendar in your menu bar or system tray, with Bikram Sambat and Gregorian dates, Tithi, holidays, reminders and widgets.</sub><br/>
       <sub><code>Tauri 2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></sub>
     </td>
@@ -56,29 +56,29 @@ I'm a **full stack engineer** in Kathmandu with a frontend focus. I've spent 2+ 
   <tr>
     <td width="50%" valign="top">
       <img src="assets/apps/synckey.png" width="52" align="left" alt="SyncKey icon" />
-      <b><a href="https://synckey.sarthaksharma.com.np">SyncKey</a></b> <sub>v1.1.1 · macOS & Windows</sub><br/>
-      <sub>Offline-first 2FA codes in your menu bar. It imports Google Authenticator exports, and syncs between Mac and iOS with end-to-end encryption.</sub><br/>
-      <sub><code>Swift 6</code> <code>SwiftUI</code> <code>CryptoKit</code> <code>Electron</code></sub>
+      <b><a href="https://synckey.sarthaksharma.com.np">SyncKey</a></b> <sub>v2.1.1 · macOS · <a href="https://www.sarthaksharma.com.np/projects/synckey">case study</a></sub><br/>
+      <sub>Offline-first 2FA codes in your menu bar. It imports Google Authenticator exports and keeps the vault on your Mac.</sub><br/>
+      <sub><code>Swift 6</code> <code>SwiftUI</code> <code>CryptoKit</code></sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/apps/clipbar.png" width="52" align="left" alt="ClipBar icon" />
-      <b><a href="https://www.sarthaksharma.com.np/creations">ClipBar</a></b> <sub>v1.1.3 · macOS & Windows</sub><br/>
+      <b><a href="https://clipbar.sarthaksharma.com.np/">ClipBar</a></b> <sub>v1.1.3 · macOS · <a href="https://www.sarthaksharma.com.np/projects/clipbar">case study</a></sub><br/>
       <sub>"Your clipboard. Never lost." Cursor-anchored quick access, plus full-text search across 10,000+ items.</sub><br/>
-      <sub><code>Swift 6</code> <code>SQLite FTS5</code> <code>Electron</code></sub>
+      <sub><code>Swift 6</code> <code>SQLite FTS5</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/apps/filebuddy.png" width="52" align="left" alt="FileBuddy icon" />
-      <b><a href="https://filebuddy.sarthaksharma.com.np/">FileBuddy</a></b> <sub>v0.2.0 · macOS & Windows</sub><br/>
+      <b><a href="https://filebuddy.sarthaksharma.com.np/">FileBuddy</a></b> <sub>v0.2.0 · macOS · <a href="https://www.sarthaksharma.com.np/projects/filebuddy">case study</a></sub><br/>
       <sub>"Every file. Every format. One place." Convert and compress images, PDFs, audio and video on your own device, with no uploads.</sub><br/>
-      <sub><code>Swift 6</code> <code>Electron</code> <code>TypeScript</code></sub>
+      <sub><code>Swift 6</code></sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/apps/passbar.png" width="52" align="left" alt="PassBar icon" />
-      <b><a href="https://www.sarthaksharma.com.np/creations">PassBar</a></b> <sub>v1.0.3 · macOS & Windows</sub><br/>
-      <sub>Passwords encrypted locally with AES-256-GCM, unlocked with Touch ID or Windows DPAPI, with live TOTP codes built in.</sub><br/>
-      <sub><code>Swift 6</code> <code>CryptoKit</code> <code>Electron</code></sub>
+      <b><a href="https://passbar.sarthaksharma.com.np/">PassBar</a></b> <sub>v1.0.3 · macOS · <a href="https://www.sarthaksharma.com.np/projects/passbar">case study</a></sub><br/>
+      <sub>Passwords encrypted locally with AES-256-GCM, unlocked with Touch ID, with live TOTP codes built in.</sub><br/>
+      <sub><code>Swift 6</code> <code>CryptoKit</code></sub>
     </td>
   </tr>
 </table>
@@ -160,6 +160,8 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
 
 ## ✍️ Recent writing
 
+- [**Building a Local-First Security Runtime and MCP Proxy** for AI coding agents](https://www.sarthaksharma.com.np/blogs/local-first-mcp-proxy-security-runtime-ai-coding-agents)
+- [**Offline Bikram Sambat ↔ Gregorian conversion in TypeScript:** tables, lookups and edge cases](https://www.sarthaksharma.com.np/blogs/offline-bikram-sambat-date-conversion-typescript)
 - [**Engineering with AI Agents and LLMs:** getting more done without losing control of your code](https://www.sarthaksharma.com.np/blogs/engineering-with-ai-coding-agents-and-llms)
 - [**Building a Nepali Calendar for macOS (Patrobar):** architecture & engineering guide](https://www.sarthaksharma.com.np/blogs/how-i-built-patrobar-macos-nepali-calendar)
 - [**Building ClipBar:** native Swift 6, Liquid Glass & SQLite FTS5](https://www.sarthaksharma.com.np/blogs/how-i-built-clipbar-macos-clipboard-manager)
@@ -178,5 +180,5 @@ brew install --cask ssarthaks/tap/patrobar   # or synckey · clipbar · filebudd
 </p>
 
 <p align="center">
-  <sub>Built in Kathmandu, Nepal 🇳🇵 · <a href="https://www.sarthaksharma.com.np/">sarthaksharma.com.np</a></sub>
+  <sub>Built & maintained by <a href="https://www.sarthaksharma.com.np/">Sarthak Sharma</a> in Kathmandu, Nepal 🇳🇵</sub>
 </p>
