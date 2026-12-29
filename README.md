@@ -42,7 +42,7 @@ I'm a **full stack engineer** in Kathmandu with a frontend focus. I've spent 2+ 
   <tr>
     <td width="50%" valign="top">
       <img src="assets/apps/agent-monitor.png" width="52" align="left" alt="Agent Monitor icon" />
-      <b><a href="https://agent-monitor.sarthaksharma.com.np">Agent Monitor</a></b> <sub>v5.0.0 · open source · <a href="https://www.sarthaksharma.com.np/projects/agent-monitor">case study</a></sub><br/>
+      <b><a href="https://agent-monitor.sarthaksharma.com.np">Agent Monitor</a></b> <sub>v5.0.1 · open source · <a href="https://www.sarthaksharma.com.np/projects/agent-monitor">case study</a></sub><br/>
       <sub>A local-first security runtime and MCP proxy for AI coding agents. It runs a 14-stage, fail-closed check on each action, with human approvals and a tamper-evident audit log.</sub><br/>
       <sub><code>TypeScript</code> <code>Node.js</code> <code>MCP</code> <code>SQLite</code></sub>
     </td>
