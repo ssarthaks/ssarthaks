@@ -1,6 +1,6 @@
-<a href="https://www.sarthaksharma.com.np/">
+<!-- <a href="https://www.sarthaksharma.com.np/">
   <img src="assets/banner.jpg" alt="Sarthak Sharma — Product Builder · Full Stack Engineer · Kathmandu, Nepal" width="100%" />
-</a>
+</a> -->
 
 <p align="center">
   <picture>
